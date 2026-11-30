@@ -1,0 +1,382 @@
+.recordlist-filter-notice {
+  --typo3-alert-padding-y: .25rem;
+  --typo3-alert-padding-x: .75rem;
+  --typo3-alert-margin-bottom: 0;
+  --typo3-alert-border-radius: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  border-width: 1px 0;
+  font-size: var(--typo3-input-sm-font-size, .875rem);
+}
+
+.recordlist-filter-notice.alert-info {
+  --typo3-alert-bg: light-dark(var(--token-color-info-15), var(--token-color-info-85));
+}
+
+.recordlist-filter-notice.alert-warning {
+  --typo3-alert-bg: light-dark(var(--token-color-warning-15), var(--token-color-warning-85));
+}
+
+.recordlist-filter-notice .btn {
+  --typo3-btn-padding-y: .0625rem;
+  --typo3-btn-padding-x: .5rem;
+  --typo3-btn-font-size: var(--typo3-input-sm-font-size, .875rem);
+}
+
+.recordlist-filter {
+  margin-bottom: var(--typo3-spacing, 1rem);
+}
+
+.recordlist-filter-group {
+  --recordlist-filter-bg: var(--typo3-surface-container-low);
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  margin-bottom: .75rem;
+  padding: 1rem;
+  background: var(--recordlist-filter-bg);
+  border: 1px solid var(--typo3-component-border-color);
+  border-inline-start: .25rem solid light-dark(var(--token-color-primary-30), var(--token-color-primary-70));
+  border-radius: .5rem;
+}
+
+.recordlist-filter-group .recordlist-filter-group {
+  --recordlist-filter-bg: var(--typo3-surface-container-base);
+  margin-bottom: 0;
+}
+
+.recordlist-filter-group .recordlist-filter-group .recordlist-filter-group {
+  --recordlist-filter-bg: var(--typo3-surface-container-high);
+}
+
+.recordlist-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+}
+
+.recordlist-filter-rule > .recordlist-filter-row {
+  flex-wrap: nowrap;
+}
+
+.recordlist-filter-row > .form-control,
+.recordlist-filter-row > .form-select:not(.w-auto) {
+  flex: 1 1 10rem;
+  width: auto;
+  min-width: 8rem;
+}
+
+.recordlist-filter-row > input[type="checkbox"] {
+  margin: 0;
+}
+
+.recordlist-filter-hint {
+  margin-top: .25rem;
+}
+
+.recordlist-filter-option {
+  display: block;
+  margin: 1rem 0 .75rem;
+}
+
+.recordlist-filter-actions {
+  display: flex;
+  gap: .5rem;
+}
+
+recordlist-filter-field-picker {
+  position: relative;
+  display: inline-block;
+}
+
+
+recordlist-filter-field-picker .recordlist-filter-picker-input {
+  width: 18rem;
+  max-width: 100%;
+}
+
+.recordlist-filter-sheet recordlist-filter-field-picker .recordlist-filter-picker-input {
+  width: 100%;
+}
+
+.recordlist-filter-picker-list {
+  position: absolute;
+  z-index: 10;
+  inset-inline-start: 0;
+  min-width: 100%;
+  width: max-content;
+  max-width: 28rem;
+  max-height: 20rem;
+  margin: .25rem 0 0;
+  padding: .25rem 0;
+  overflow-y: auto;
+  list-style: none;
+  background: var(--typo3-surface-base);
+  border: 1px solid var(--typo3-component-border-color);
+  border-radius: .5rem;
+  box-shadow: 0 .25rem .75rem rgb(0 0 0 / .15);
+}
+
+.recordlist-filter-picker-group {
+  padding: .25rem .75rem;
+  font-size: .75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  opacity: .6;
+}
+
+.recordlist-filter-picker-option,
+.recordlist-filter-picker-empty {
+  padding: .25rem .75rem;
+  cursor: pointer;
+}
+
+.recordlist-filter-picker-empty {
+  cursor: default;
+  opacity: .7;
+}
+
+.recordlist-filter-picker-option.active,
+.recordlist-filter-picker-option:hover {
+  background: var(--typo3-component-hover-bg, rgb(0 0 0 / .06));
+}
+
+.recordlist-filter-picker-option[aria-selected="true"] {
+  font-weight: bold;
+}
+
+.recordlist-filter-premium {
+  margin: .75rem 0 0;
+}
+
+.recordlist-filter-premium-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.recordlist-filter-premium p {
+  margin: .25rem 0 0;
+}
+
+.recordlist-filter-separator {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  color: var(--typo3-component-color);
+  font-size: .75rem;
+  opacity: .7;
+}
+
+.recordlist-filter-separator::before,
+.recordlist-filter-separator::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--typo3-component-border-color);
+}
+
+.recordlist-filter-children {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  margin-inline-start: .5rem;
+  padding-inline-start: 1rem;
+  border-inline-start: 2px solid var(--typo3-component-border-color);
+}
+
+recordlist-filter-editor {
+  display: block;
+  scroll-margin-top: 8rem;
+}
+
+.recordlist-filter-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+}
+
+.recordlist-filter-toggle-button {
+  cursor: pointer;
+}
+
+.recordlist-filter-chevron {
+  display: inline-flex;
+  transition: transform .15s;
+}
+
+.recordlist-filter-toggle-button[aria-expanded="true"] .recordlist-filter-chevron {
+  transform: rotate(180deg);
+}
+
+.recordlist-filter-fieldset {
+  min-width: 0;
+  margin: 0 0 .75rem;
+  padding: 1rem;
+  background: var(--typo3-surface-container-low);
+  border: 1px solid var(--typo3-component-border-color);
+  border-inline-start: .25rem solid light-dark(var(--token-color-primary-30), var(--token-color-primary-70));
+  border-radius: .5rem;
+}
+
+.recordlist-filter-fieldset > legend {
+  /* floated, so that it stays inside the frame instead of sitting on its border */
+  float: left;
+  width: 100%;
+  margin-bottom: .25rem;
+  padding: 0;
+  font-size: inherit;
+  font-weight: bold;
+}
+
+.recordlist-filter-fieldset > legend ~ .recordlist-filter-group {
+  clear: left;
+}
+
+/* The fieldset is the frame of the outermost group. */
+.recordlist-filter-fieldset > .recordlist-filter-group {
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+}
+
+.recordlist-filter-intro {
+  margin: 0 0 .75rem;
+  font-size: .875rem;
+  opacity: .7;
+}
+
+/* The panel below the toggle buttons: the surface of the other panels */
+.recordlist-filter-panel {
+  margin-top: .75rem;
+  padding: 1rem;
+  background: var(--typo3-surface-container-low);
+  border: 1px solid var(--typo3-component-border-color);
+  border-radius: .5rem;
+}
+
+.recordlist-filter-panel > .recordlist-filter-fieldset {
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+}
+
+.recordlist-filter-row > input[type="color"].form-control {
+  flex: 0 0 5rem;
+  min-width: 5rem;
+  padding: .125rem .25rem;
+}
+
+.recordlist-filter-standalone .recordlist-filter-panel {
+  margin-top: 0;
+}
+
+.recordlist-filter-sheet {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: var(--typo3-surface-base);
+}
+
+.recordlist-filter-sheet-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: .75rem 1rem;
+  border-bottom: 1px solid var(--typo3-component-border-color);
+}
+
+.recordlist-filter-sheet-title {
+  font-weight: bold;
+}
+
+.recordlist-filter-sheet-body {
+  flex: 1;
+  overflow: auto;
+  padding: 1rem;
+}
+
+.recordlist-heading-actions recordlist-filter-editor {
+  display: contents;
+}
+
+/* The sheet: no frames around the panels, the rules are cards, the actions stay in reach */
+.recordlist-filter-sheet .recordlist-filter-chevron {
+  display: none;
+}
+
+.recordlist-filter-sheet .recordlist-filter-panel,
+.recordlist-filter-sheet .recordlist-filter-fieldset {
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+}
+
+.recordlist-filter-sheet .recordlist-filter-panel {
+  margin-top: 1rem;
+}
+
+.recordlist-filter-sheet .recordlist-filter-rule {
+  padding: .625rem;
+  background: var(--typo3-surface-container-low);
+  border: 1px solid var(--typo3-component-border-color);
+  border-radius: .5rem;
+}
+
+.recordlist-filter-sheet .recordlist-filter-rule > .recordlist-filter-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) auto;
+}
+
+.recordlist-filter-sheet .recordlist-filter-rule > .recordlist-filter-row > * {
+  min-width: 0;
+}
+
+.recordlist-filter-sheet .recordlist-filter-rule > .recordlist-filter-row > :nth-child(1) {
+  grid-column: 1 / 3;
+}
+
+.recordlist-filter-sheet .recordlist-filter-rule > .recordlist-filter-row > :last-child {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.recordlist-filter-sheet .recordlist-filter-rule > .recordlist-filter-row > :nth-child(2) {
+  grid-column: 1;
+}
+
+.recordlist-filter-sheet .recordlist-filter-rule > .recordlist-filter-row > :nth-child(2):nth-last-child(2) {
+  grid-column: 1 / 4;
+}
+
+.recordlist-filter-sheet .recordlist-filter-rule > .recordlist-filter-row > :nth-child(3):not(:last-child) {
+  grid-column: 2 / 4;
+}
+
+.recordlist-filter-sheet .recordlist-filter-actions {
+  position: sticky;
+  bottom: -1rem;
+  margin: 1rem -1rem -1rem;
+  padding: .75rem 1rem;
+  background: var(--typo3-surface-base);
+  border-top: 1px solid var(--typo3-component-border-color);
+}
+
+.recordlist-filter-sheet .recordlist-filter-sheet-body form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.recordlist-filter-sheet .recordlist-filter-sheet-body .recordlist-filter-panel {
+  margin-top: 0;
+}

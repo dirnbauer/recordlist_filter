@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" datatype="plaintext" original="EXT:recordlist_filter/Resources/Private/Language/query.xlf" date="2026-11-06T12:00:00Z" product-name="recordlist_filter">
+    <header/>
+    <body>
+      <trans-unit id="heading">
+        <source>Query records</source>
+      </trans-unit>
+      <trans-unit id="table.label">
+        <source>Table</source>
+      </trans-unit>
+      <trans-unit id="table.choose">
+        <source>Choose a table</source>
+      </trans-unit>
+      <trans-unit id="table.select">
+        <source>Select table</source>
+      </trans-unit>
+      <trans-unit id="columns.label">
+        <source>Show more columns</source>
+      </trans-unit>
+      <trans-unit id="columns.hint">
+        <source>uid, pid and the title are always shown. Hold Ctrl or Cmd to choose several.</source>
+      </trans-unit>
+      <trans-unit id="button.search">
+        <source>Search</source>
+      </trans-unit>
+      <trans-unit id="button.export">
+        <source>Export as CSV</source>
+      </trans-unit>
+      <trans-unit id="export.limit">
+        <source>The export holds at most {limit} records.</source>
+      </trans-unit>
+      <trans-unit id="result.count">
+        <source>{count, plural, one {# record found} other {# records found}}</source>
+      </trans-unit>
+      <trans-unit id="result.none">
+        <source>No records match.</source>
+      </trans-unit>
+      <trans-unit id="row.edit">
+        <source>Edit</source>
+      </trans-unit>
+      <trans-unit id="pagination">
+        <source>Pages</source>
+      </trans-unit>
+      <trans-unit id="pagination.previous">
+        <source>Previous</source>
+      </trans-unit>
+      <trans-unit id="pagination.next">
+        <source>Next</source>
+      </trans-unit>
+      <trans-unit id="pagination.page">
+        <source>Page {page} of {pages}</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

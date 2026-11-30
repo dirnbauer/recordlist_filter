@@ -1,0 +1,8 @@
+/.Build/
+/.cache/
+/composer.lock
+/typo3temp/
+/var/
+.phpunit.cache/
+/_notes/
+/Documentation-GENERATED-temp/

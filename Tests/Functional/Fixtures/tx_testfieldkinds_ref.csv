@@ -1,0 +1,7 @@
+"tx_testfieldkinds_ref"
+,"uid","pid","uid_foreign","tablenames","fieldname","deleted"
+,1,0,1,"tx_testfieldkinds_record","refs",0
+,2,0,2,"tx_testfieldkinds_record","other_refs",0
+,3,0,3,"tt_content","refs",0
+,4,0,4,"tx_testfieldkinds_record","refs",1
+,5,0,5,"tx_testfieldkinds_record","refs",0

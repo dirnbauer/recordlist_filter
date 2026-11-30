@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="EXT:recordlist_filter/Resources/Private/Language/messages.xlf" date="2026-11-04T12:00:00Z" product-name="recordlist_filter">
+    <header/>
+    <body>
+      <trans-unit id="operator.equal">
+        <source>equal =</source>
+        <target>gleich =</target>
+      </trans-unit>
+      <trans-unit id="operator.not_equal">
+        <source>not equal ≠</source>
+        <target>ungleich ≠</target>
+      </trans-unit>
+      <trans-unit id="operator.less">
+        <source>less than &lt;</source>
+        <target>kleiner als &lt;</target>
+      </trans-unit>
+      <trans-unit id="operator.greater">
+        <source>greater than &gt;</source>
+        <target>größer als &gt;</target>
+      </trans-unit>
+      <trans-unit id="operator.contains">
+        <source>contains</source>
+        <target>enthält</target>
+      </trans-unit>
+      <trans-unit id="operator.not_contains">
+        <source>does not contain</source>
+        <target>enthält nicht</target>
+      </trans-unit>
+      <trans-unit id="operator.begins_with">
+        <source>begins with</source>
+        <target>beginnt mit</target>
+      </trans-unit>
+      <trans-unit id="operator.ends_with">
+        <source>ends with</source>
+        <target>endet mit</target>
+      </trans-unit>
+      <trans-unit id="operator.is_empty">
+        <source>is empty</source>
+        <target>ist leer</target>
+      </trans-unit>
+      <trans-unit id="operator.is_not_empty">
+        <source>is not empty</source>
+        <target>ist nicht leer</target>
+      </trans-unit>
+      <trans-unit id="operator.has">
+        <source>has</source>
+        <target>enthält</target>
+      </trans-unit>
+      <trans-unit id="operator.has_not">
+        <source>has not</source>
+        <target>enthält nicht</target>
+      </trans-unit>
+      <trans-unit id="condition.and">
+        <source>and</source>
+        <target>und</target>
+      </trans-unit>
+      <trans-unit id="condition.or">
+        <source>or</source>
+        <target>oder</target>
+      </trans-unit>
+      <trans-unit id="condition.not">
+        <source>not</source>
+        <target>nicht</target>
+      </trans-unit>
+      <trans-unit id="group.fields">
+        <source>Fields</source>
+        <target>Felder</target>
+      </trans-unit>
+      <trans-unit id="group.system">
+        <source>System</source>
+        <target>System</target>
+      </trans-unit>
+      <trans-unit id="group.empty">
+        <source>Empty group, ignored.</source>
+        <target>Leere Gruppe, wird ignoriert.</target>
+      </trans-unit>
+      <trans-unit id="group.noRules">
+        <source>No rules yet.</source>
+        <target>Noch keine Regeln.</target>
+      </trans-unit>
+      <trans-unit id="group.negate">
+        <source>negate</source>
+        <target>negieren</target>
+      </trans-unit>
+      <trans-unit id="aria.field">
+        <source>Field</source>
+        <target>Feld</target>
+      </trans-unit>
+      <trans-unit id="aria.operator">
+        <source>Operator</source>
+        <target>Operator</target>
+      </trans-unit>
+      <trans-unit id="aria.value">
+        <source>Value</source>
+        <target>Wert</target>
+      </trans-unit>
+      <trans-unit id="aria.condition">
+        <source>Combine rules with</source>
+        <target>Regeln verknüpfen mit</target>
+      </trans-unit>
+      <trans-unit id="aria.rootGroup">
+        <source>Filter rules</source>
+        <target>Filterregeln</target>
+      </trans-unit>
+      <trans-unit id="aria.group">
+        <source>Group {position}</source>
+        <target>Gruppe {position}</target>
+      </trans-unit>
+      <trans-unit id="aria.rule">
+        <source>Rule {position}</source>
+        <target>Regel {position}</target>
+      </trans-unit>
+      <trans-unit id="aria.addRule">
+        <source>Add rule</source>
+        <target>Regel hinzufügen</target>
+      </trans-unit>
+      <trans-unit id="aria.addGroup">
+        <source>Add group</source>
+        <target>Gruppe hinzufügen</target>
+      </trans-unit>
+      <trans-unit id="aria.removeRule">
+        <source>Remove rule {position}</source>
+        <target>Regel {position} entfernen</target>
+      </trans-unit>
+      <trans-unit id="aria.removeGroup">
+        <source>Remove group {position}</source>
+        <target>Gruppe {position} entfernen</target>
+      </trans-unit>
+      <trans-unit id="announce.ruleAdded">
+        <source>Rule {position} added</source>
+        <target>Regel {position} hinzugefügt</target>
+      </trans-unit>
+      <trans-unit id="announce.groupAdded">
+        <source>Group {position} added</source>
+        <target>Gruppe {position} hinzugefügt</target>
+      </trans-unit>
+      <trans-unit id="announce.ruleRemoved">
+        <source>Rule removed</source>
+        <target>Regel entfernt</target>
+      </trans-unit>
+      <trans-unit id="announce.groupRemoved">
+        <source>Group removed</source>
+        <target>Gruppe entfernt</target>
+      </trans-unit>
+      <trans-unit id="legend.title">
+        <source>Rules</source>
+        <target>Regeln</target>
+      </trans-unit>
+      <trans-unit id="button.rule">
+        <source>Rule</source>
+        <target>Regel</target>
+      </trans-unit>
+      <trans-unit id="button.group">
+        <source>Group</source>
+        <target>Gruppe</target>
+      </trans-unit>
+      <trans-unit id="button.removeRule">
+        <source>Remove rule</source>
+        <target>Regel entfernen</target>
+      </trans-unit>
+      <trans-unit id="button.removeGroup">
+        <source>Remove group</source>
+        <target>Gruppe entfernen</target>
+      </trans-unit>
+      <trans-unit id="button.apply">
+        <source>Apply</source>
+        <target>Anwenden</target>
+      </trans-unit>
+      <trans-unit id="button.reset">
+        <source>Reset</source>
+        <target>Zurücksetzen</target>
+      </trans-unit>
+      <trans-unit id="button.clear">
+        <source>Clear rules</source>
+        <target>Regeln löschen</target>
+      </trans-unit>
+      <trans-unit id="link.edit">
+        <source>Edit filter</source>
+        <target>Filter bearbeiten</target>
+      </trans-unit>
+      <trans-unit id="option.overview">
+        <source>Also apply in the list of all tables</source>
+        <target>Auch in der Liste aller Tabellen anwenden</target>
+      </trans-unit>
+      <trans-unit id="summary.label">
+        <source>Filter</source>
+        <target>Filter</target>
+      </trans-unit>
+      <trans-unit id="summary.ignoredField">
+        <source>⚠ {field} ignored</source>
+        <target>⚠ {field} wird ignoriert</target>
+      </trans-unit>
+      <trans-unit id="summary.ignoredNoValue">
+        <source>⚠ {field} {operator} ignored (no value)</source>
+        <target>⚠ {field} {operator} wird ignoriert (kein Wert)</target>
+      </trans-unit>
+      <trans-unit id="operator.yes">
+        <source>ist ja</source>
+        <target>ist ja</target>
+      </trans-unit>
+      <trans-unit id="operator.no">
+        <source>ist nein</source>
+        <target>ist nein</target>
+      </trans-unit>
+      <trans-unit id="badge.active">
+        <source>active</source>
+        <target>aktiv</target>
+      </trans-unit>
+      <trans-unit id="notice.active">
+        <source>Filter active:</source>
+        <target>Filter aktiv:</target>
+      </trans-unit>
+      <trans-unit id="notice.noMatch">
+        <source>Filter active for {table}, no records match:</source>
+        <target>Filter aktiv für {table}, keine Datensätze passen:</target>
+      </trans-unit>
+      <trans-unit id="rule.noValue">
+        <source>No value: this rule is ignored.</source>
+        <target>Kein Wert: Diese Regel wird ignoriert.</target>
+      </trans-unit>
+      <trans-unit id="rule.unavailable">
+        <source>{field} {operator} "{value}" is not available and is ignored</source>
+        <target>{field} {operator} „{value}“ ist nicht verfügbar und wird ignoriert</target>
+      </trans-unit>
+      <trans-unit id="system.uid">
+        <source>UID</source>
+        <target>UID</target>
+      </trans-unit>
+      <trans-unit id="system.pid">
+        <source>Page ID (pid)</source>
+        <target>Seiten-ID (pid)</target>
+      </trans-unit>
+      <trans-unit id="system.created">
+        <source>Created</source>
+        <target>Erstellt</target>
+      </trans-unit>
+      <trans-unit id="system.lastModified">
+        <source>Last modified</source>
+        <target>Zuletzt geändert</target>
+      </trans-unit>
+      <trans-unit id="system.disabled">
+        <source>Disabled</source>
+        <target>Deaktiviert</target>
+      </trans-unit>
+      <trans-unit id="system.startTime">
+        <source>Start time</source>
+        <target>Startzeit</target>
+      </trans-unit>
+      <trans-unit id="system.endTime">
+        <source>End time</source>
+        <target>Endzeit</target>
+      </trans-unit>
+      <trans-unit id="system.editLock">
+        <source>Edit lock</source>
+        <target>Bearbeitungssperre</target>
+      </trans-unit>
+      <trans-unit id="hint.needsRule">
+        <source>Add a rule first.</source>
+        <target>Füge zuerst eine Regel hinzu.</target>
+      </trans-unit>
+      <trans-unit id="picker.noMatch">
+        <source>No field matches.</source>
+        <target>Kein Feld passt.</target>
+      </trans-unit>
+      <trans-unit id="picker.results">
+        <source>{count, plural, one {# field} other {# fields}} found</source>
+        <target>{count, plural, one {# Feld} other {# Felder}} gefunden</target>
+      </trans-unit>
+      <trans-unit id="premium.dismiss">
+        <source>Hide this note for two weeks</source>
+        <target>Diesen Hinweis für zwei Wochen ausblenden</target>
+      </trans-unit>
+      <trans-unit id="premium.hint">
+        <source>Save filters under a name and share them with other backend users: the premium extension "Record list filter presets" adds that. This note is only shown to admins.</source>
+        <target>Filter unter einem Namen speichern und mit anderen Backend-Benutzern teilen: Das ergänzt die Premium-Extension "Record list filter presets". Dieser Hinweis wird nur Admins angezeigt.</target>
+      </trans-unit>
+      <trans-unit id="premium.link">
+        <source>More information</source>
+        <target>Mehr Informationen</target>
+      </trans-unit>
+      <trans-unit id="notice.temporary">
+        <source>Temporary filter</source>
+        <target>Temporärer Filter</target>
+      </trans-unit>
+      <trans-unit id="operator.count_equal">
+        <source>count equal =</source>
+        <target>Anzahl gleich =</target>
+      </trans-unit>
+      <trans-unit id="operator.count_less">
+        <source>count less than &lt;</source>
+        <target>Anzahl kleiner als &lt;</target>
+      </trans-unit>
+      <trans-unit id="operator.count_greater">
+        <source>count greater than &gt;</source>
+        <target>Anzahl größer als &gt;</target>
+      </trans-unit>
+      <trans-unit id="premium.title">
+        <source>Premium extension available</source>
+        <target>Premium-Extension verfügbar</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

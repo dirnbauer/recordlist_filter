@@ -1,0 +1,6 @@
+"fe_users"
+,"uid","pid","username","name","email","usergroup","disable","crdate"
+,1,0,"alice","Alice Anders","alice@example.com","1,2",0,1700000000
+,2,0,"bob","Bob Brown","","2",1,1710000000
+,3,0,"carol","Carol Cole","carol@test.org","",0,1720000000
+,4,0,"dave_100%","Dave Dunn","dave@example.com","1",0,1730000000

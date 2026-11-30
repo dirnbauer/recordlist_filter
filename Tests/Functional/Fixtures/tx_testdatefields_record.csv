@@ -1,0 +1,5 @@
+"tx_testdatefields_record"
+,"uid","pid","title","restricted","inputdatetime_1","inputdatetime_2","inputdatetime_3","inputdatetime_4","inputdatetime_5","inputdatetime_6","inputdatetime_12","inputdatetime_13"
+,1,0,"alpha","secret-1",1710072000,"2024-03-10",1710072000,"2024-03-10 12:00:00",43200,43200,"12:00:00","12:00:00"
+,2,0,"beta","secret-2",1710158400,"2024-03-11",1710075600,"2024-03-11 13:00:00",46800,43201,"13:00:00","12:00:01"
+,3,0,"gamma","",0,\NULL,0,\NULL,0,0,\NULL,\NULL

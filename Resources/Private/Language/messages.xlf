@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" datatype="plaintext" original="EXT:recordlist_filter/Resources/Private/Language/messages.xlf" date="2026-11-04T12:00:00Z" product-name="recordlist_filter">
+    <header/>
+    <body>
+      <trans-unit id="operator.equal">
+        <source>equal =</source>
+      </trans-unit>
+      <trans-unit id="operator.not_equal">
+        <source>not equal ≠</source>
+      </trans-unit>
+      <trans-unit id="operator.less">
+        <source>less than &lt;</source>
+      </trans-unit>
+      <trans-unit id="operator.greater">
+        <source>greater than &gt;</source>
+      </trans-unit>
+      <trans-unit id="operator.contains">
+        <source>contains</source>
+      </trans-unit>
+      <trans-unit id="operator.not_contains">
+        <source>does not contain</source>
+      </trans-unit>
+      <trans-unit id="operator.begins_with">
+        <source>begins with</source>
+      </trans-unit>
+      <trans-unit id="operator.ends_with">
+        <source>ends with</source>
+      </trans-unit>
+      <trans-unit id="operator.is_empty">
+        <source>is empty</source>
+      </trans-unit>
+      <trans-unit id="operator.is_not_empty">
+        <source>is not empty</source>
+      </trans-unit>
+      <trans-unit id="operator.has">
+        <source>has</source>
+      </trans-unit>
+      <trans-unit id="operator.has_not">
+        <source>has not</source>
+      </trans-unit>
+      <trans-unit id="condition.and">
+        <source>and</source>
+      </trans-unit>
+      <trans-unit id="condition.or">
+        <source>or</source>
+      </trans-unit>
+      <trans-unit id="condition.not">
+        <source>not</source>
+      </trans-unit>
+      <trans-unit id="group.fields">
+        <source>Fields</source>
+      </trans-unit>
+      <trans-unit id="group.system">
+        <source>System</source>
+      </trans-unit>
+      <trans-unit id="group.empty">
+        <source>Empty group, ignored.</source>
+      </trans-unit>
+      <trans-unit id="group.noRules">
+        <source>No rules yet.</source>
+      </trans-unit>
+      <trans-unit id="group.negate">
+        <source>negate</source>
+      </trans-unit>
+      <trans-unit id="aria.field">
+        <source>Field</source>
+      </trans-unit>
+      <trans-unit id="aria.operator">
+        <source>Operator</source>
+      </trans-unit>
+      <trans-unit id="aria.value">
+        <source>Value</source>
+      </trans-unit>
+      <trans-unit id="aria.condition">
+        <source>Combine rules with</source>
+      </trans-unit>
+      <trans-unit id="aria.rootGroup">
+        <source>Filter rules</source>
+      </trans-unit>
+      <trans-unit id="aria.group">
+        <source>Group {position}</source>
+      </trans-unit>
+      <trans-unit id="aria.rule">
+        <source>Rule {position}</source>
+      </trans-unit>
+      <trans-unit id="aria.addRule">
+        <source>Add rule</source>
+      </trans-unit>
+      <trans-unit id="aria.addGroup">
+        <source>Add group</source>
+      </trans-unit>
+      <trans-unit id="aria.removeRule">
+        <source>Remove rule {position}</source>
+      </trans-unit>
+      <trans-unit id="aria.removeGroup">
+        <source>Remove group {position}</source>
+      </trans-unit>
+      <trans-unit id="announce.ruleAdded">
+        <source>Rule {position} added</source>
+      </trans-unit>
+      <trans-unit id="announce.groupAdded">
+        <source>Group {position} added</source>
+      </trans-unit>
+      <trans-unit id="announce.ruleRemoved">
+        <source>Rule removed</source>
+      </trans-unit>
+      <trans-unit id="announce.groupRemoved">
+        <source>Group removed</source>
+      </trans-unit>
+      <trans-unit id="legend.title">
+        <source>Rules</source>
+      </trans-unit>
+      <trans-unit id="button.rule">
+        <source>Rule</source>
+      </trans-unit>
+      <trans-unit id="button.group">
+        <source>Group</source>
+      </trans-unit>
+      <trans-unit id="button.removeRule">
+        <source>Remove rule</source>
+      </trans-unit>
+      <trans-unit id="button.removeGroup">
+        <source>Remove group</source>
+      </trans-unit>
+      <trans-unit id="button.apply">
+        <source>Apply</source>
+      </trans-unit>
+      <trans-unit id="button.reset">
+        <source>Reset</source>
+      </trans-unit>
+      <trans-unit id="button.clear">
+        <source>Clear rules</source>
+      </trans-unit>
+      <trans-unit id="link.edit">
+        <source>Edit filter</source>
+      </trans-unit>
+      <trans-unit id="option.overview">
+        <source>Also apply in the list of all tables</source>
+      </trans-unit>
+      <trans-unit id="summary.label">
+        <source>Filter</source>
+      </trans-unit>
+      <trans-unit id="summary.ignoredField">
+        <source>⚠ {field} ignored</source>
+      </trans-unit>
+      <trans-unit id="summary.ignoredNoValue">
+        <source>⚠ {field} {operator} ignored (no value)</source>
+      </trans-unit>
+      <trans-unit id="operator.yes">
+        <source>is yes</source>
+      </trans-unit>
+      <trans-unit id="operator.no">
+        <source>is no</source>
+      </trans-unit>
+      <trans-unit id="badge.active">
+        <source>active</source>
+      </trans-unit>
+      <trans-unit id="notice.active">
+        <source>Filter active:</source>
+      </trans-unit>
+      <trans-unit id="notice.noMatch">
+        <source>Filter active for {table}, no records match:</source>
+      </trans-unit>
+      <trans-unit id="rule.noValue">
+        <source>No value: this rule is ignored.</source>
+      </trans-unit>
+      <trans-unit id="rule.unavailable">
+        <source>{field} {operator} "{value}" is not available and is ignored</source>
+      </trans-unit>
+      <trans-unit id="system.uid">
+        <source>UID</source>
+      </trans-unit>
+      <trans-unit id="system.pid">
+        <source>Page ID (pid)</source>
+      </trans-unit>
+      <trans-unit id="system.created">
+        <source>Created</source>
+      </trans-unit>
+      <trans-unit id="system.lastModified">
+        <source>Last modified</source>
+      </trans-unit>
+      <trans-unit id="system.disabled">
+        <source>Disabled</source>
+      </trans-unit>
+      <trans-unit id="system.startTime">
+        <source>Start time</source>
+      </trans-unit>
+      <trans-unit id="system.endTime">
+        <source>End time</source>
+      </trans-unit>
+      <trans-unit id="system.editLock">
+        <source>Edit lock</source>
+      </trans-unit>
+      <trans-unit id="hint.needsRule">
+        <source>Add a rule first.</source>
+      </trans-unit>
+      <trans-unit id="picker.noMatch">
+        <source>No field matches.</source>
+      </trans-unit>
+      <trans-unit id="picker.results">
+        <source>{count, plural, one {# field} other {# fields}} found</source>
+      </trans-unit>
+      <trans-unit id="premium.dismiss">
+        <source>Hide this note for two weeks</source>
+      </trans-unit>
+      <trans-unit id="premium.hint">
+        <source>Save filters under a name and share them with other backend users: the premium extension "Record list filter presets" adds that. This note is only shown to admins.</source>
+      </trans-unit>
+      <trans-unit id="premium.link">
+        <source>More information</source>
+      </trans-unit>
+      <trans-unit id="notice.temporary">
+        <source>Temporary filter</source>
+      </trans-unit>
+      <trans-unit id="operator.count_equal">
+        <source>count equal =</source>
+      </trans-unit>
+      <trans-unit id="operator.count_less">
+        <source>count less than &lt;</source>
+      </trans-unit>
+      <trans-unit id="operator.count_greater">
+        <source>count greater than &gt;</source>
+      </trans-unit>
+      <trans-unit id="premium.title">
+        <source>Premium extension available</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

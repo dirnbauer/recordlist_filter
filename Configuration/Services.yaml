@@ -1,0 +1,15 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  GeorgRinger\RecordlistFilter\:
+    resource: '../Classes/*'
+    # Value objects and enums are no services
+    exclude:
+      - '../Classes/Filter/Field/Field.php'
+      - '../Classes/Filter/Field/FieldType.php'
+      - '../Classes/Filter/Field/Relation.php'
+      - '../Classes/Filter/Handler/FieldContext.php'
+      - '../Classes/Query/QueryResult.php'

@@ -1,0 +1,20 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+
+<div class="recordlist-filter-sheet">
+    <div class="recordlist-filter-sheet-header">
+        <span class="recordlist-filter-sheet-title"><f:translate key="recordlist_filter.messages:summary.label" />: {tableLabel}</span>
+        <button type="button" class="btn btn-default t3js-recordlist-filter-close">
+            <core:icon identifier="actions-close" size="small" />
+            <f:translate key="core.common:close" />
+        </button>
+    </div>
+    <div class="recordlist-filter-sheet-body">
+        <f:format.raw>{element}</f:format.raw>
+    </div>
+</div>
+
+</html>

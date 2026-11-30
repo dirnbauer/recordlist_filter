@@ -1,0 +1,18 @@
+{
+	"name": "typo3tests/recordlist-filter-test-field-kinds",
+	"type": "typo3-cms-extension",
+	"description": "Table with a bitmask, multi value selects and a category list",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"typo3/cms-core": "*"
+	},
+	"extra": {
+		"typo3/cms": {
+			"extension-key": "test_field_kinds",
+			"version": "1.0.0",
+			"Package": {
+				"providesPackages": {}
+			}
+		}
+	}
+}

@@ -1,0 +1,5 @@
+"pages"
+,"uid","pid","title","perms_everybody","deleted"
+,1,0,"root",31,0
+,2,1,"child",31,0
+,3,2,"grandchild",31,0

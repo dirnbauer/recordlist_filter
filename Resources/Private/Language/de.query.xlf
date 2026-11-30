@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="EXT:recordlist_filter/Resources/Private/Language/query.xlf" date="2026-11-06T12:00:00Z" product-name="recordlist_filter">
+    <header/>
+    <body>
+      <trans-unit id="heading">
+        <source>Query records</source>
+        <target>Datensätze abfragen</target>
+      </trans-unit>
+      <trans-unit id="table.label">
+        <source>Table</source>
+        <target>Tabelle</target>
+      </trans-unit>
+      <trans-unit id="table.choose">
+        <source>Choose a table</source>
+        <target>Tabelle wählen</target>
+      </trans-unit>
+      <trans-unit id="table.select">
+        <source>Select table</source>
+        <target>Tabelle auswählen</target>
+      </trans-unit>
+      <trans-unit id="columns.label">
+        <source>Show more columns</source>
+        <target>Weitere Spalten anzeigen</target>
+      </trans-unit>
+      <trans-unit id="columns.hint">
+        <source>uid, pid and the title are always shown. Hold Ctrl or Cmd to choose several.</source>
+        <target>uid, pid und der Titel werden immer gezeigt. Mit Strg oder Cmd lassen sich mehrere wählen.</target>
+      </trans-unit>
+      <trans-unit id="button.search">
+        <source>Search</source>
+        <target>Suchen</target>
+      </trans-unit>
+      <trans-unit id="button.export">
+        <source>Export as CSV</source>
+        <target>Als CSV exportieren</target>
+      </trans-unit>
+      <trans-unit id="export.limit">
+        <source>The export holds at most {limit} records.</source>
+        <target>Der Export enthält höchstens {limit} Datensätze.</target>
+      </trans-unit>
+      <trans-unit id="result.count">
+        <source>{count, plural, one {# record found} other {# records found}}</source>
+        <target>{count, plural, one {# Datensatz gefunden} other {# Datensätze gefunden}}</target>
+      </trans-unit>
+      <trans-unit id="result.none">
+        <source>No records match.</source>
+        <target>Kein Datensatz passt.</target>
+      </trans-unit>
+      <trans-unit id="row.edit">
+        <source>Edit</source>
+        <target>Bearbeiten</target>
+      </trans-unit>
+      <trans-unit id="pagination">
+        <source>Pages</source>
+        <target>Seiten</target>
+      </trans-unit>
+      <trans-unit id="pagination.previous">
+        <source>Previous</source>
+        <target>Zurück</target>
+      </trans-unit>
+      <trans-unit id="pagination.next">
+        <source>Next</source>
+        <target>Weiter</target>
+      </trans-unit>
+      <trans-unit id="pagination.page">
+        <source>Page {page} of {pages}</source>
+        <target>Seite {page} von {pages}</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

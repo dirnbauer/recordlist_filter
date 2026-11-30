@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<guides xmlns="https://www.phpdoc.org/guides"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="https://www.phpdoc.org/guides ../vendor/phpdocumentor/guides-cli/resources/schema/guides.xsd"
+        links-are-relative="true"
+        default-code-language="php"
+>
+    <extension class="\T3Docs\Typo3DocsTheme\DependencyInjection\Typo3DocsThemeExtension"
+               project-repository="https://github.com/georgringer/recordlist_filter"
+               project-issues="https://github.com/georgringer/recordlist_filter/issues"
+               edit-on-github-branch="main"
+               edit-on-github="georgringer/recordlist_filter"
+               edit-on-github-directory="Documentation"
+               interlink-shortcode="georgringer/recordlist-filter"
+    />
+    <project title="Record list filter"
+             release="main (development)"
+             version="main (development)"
+             copyright="since 2025 by Georg Ringer &amp; Contributors"/>
+</guides>

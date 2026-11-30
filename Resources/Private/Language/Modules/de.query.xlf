@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="EXT:recordlist_filter/Resources/Private/Language/Modules/query.xlf" date="2026-11-06T12:00:00Z" product-name="recordlist_filter">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Query records</source>
+        <target>Datensätze abfragen</target>
+      </trans-unit>
+      <trans-unit id="short_description">
+        <source>Find records of any table on every page with the filter editor</source>
+        <target>Datensätze jeder Tabelle auf allen Seiten mit dem Filter-Editor finden</target>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Choose a table, describe the records with nested AND/OR rules and list, count or export them from the whole page tree.</source>
+        <target>Tabelle wählen, die Datensätze mit verschachtelten UND/ODER-Regeln beschreiben und aus dem ganzen Seitenbaum auflisten, zählen oder exportieren.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

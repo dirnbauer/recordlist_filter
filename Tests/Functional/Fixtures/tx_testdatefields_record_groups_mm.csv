@@ -1,0 +1,6 @@
+"tx_testdatefields_record_groups_mm"
+,"uid_local","uid_foreign","sorting","sorting_foreign","fieldname"
+,1,1,1,0,"groups_mm"
+,1,2,2,0,"groups_mm"
+,2,2,1,0,"groups_mm"
+,3,1,1,0,"another_field"

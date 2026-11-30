@@ -1,0 +1,4 @@
+"be_groups"
+,"uid","pid","title","tables_select","non_exclude_fields"
+,1,0,"restricted allowed","tx_testdatefields_record","tx_testdatefields_record:restricted"
+,2,0,"table only","tx_testdatefields_record",""

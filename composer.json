@@ -1,0 +1,52 @@
+{
+	"name": "georgringer/recordlist-filter",
+	"type": "typo3-cms-extension",
+	"description": "Record list filter - Nested AND/OR filter for the record list",
+	"authors": [
+		{
+			"name": "Georg Ringer",
+			"role": "Developer"
+		}
+	],
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">= 8.3 < 8.7",
+		"typo3/cms-backend": "^14.3 || 15.0.*@dev",
+		"typo3/cms-core": "^14.3 || 15.0.*@dev"
+	},
+	"require-dev": {
+		"typo3/testing-framework": "dev-main"
+	},
+	"autoload": {
+		"psr-4": {
+			"GeorgRinger\\RecordlistFilter\\": "Classes"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"GeorgRinger\\RecordlistFilter\\Tests\\": "Tests/"
+		}
+	},
+	"minimum-stability": "dev",
+	"prefer-stable": true,
+	"config": {
+		"allow-plugins": {
+			"typo3/class-alias-loader": true,
+			"typo3/cms-composer-installers": true
+		},
+		"bin-dir": ".Build/bin",
+		"lock": false,
+		"sort-packages": true,
+		"vendor-dir": ".Build/vendor"
+	},
+	"extra": {
+		"typo3/cms": {
+			"extension-key": "recordlist_filter",
+			"version": "0.1.0",
+			"web-dir": ".Build/Web",
+			"Package": {
+				"providesPackages": {}
+			}
+		}
+	}
+}
