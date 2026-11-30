@@ -25,7 +25,3 @@ Requires TYPO3 14.3 or 15 and PHP 8.3 to 8.6.
 ## 📚 Documentation
 
 Usage, limits and notes for developers are in [`Documentation/`](Documentation/Index.rst).
-
-## 📄 License
-
-GPL-2.0-or-later. Author: Georg Ringer.
