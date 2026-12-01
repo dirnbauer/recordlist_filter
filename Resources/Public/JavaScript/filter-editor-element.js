@@ -272,7 +272,16 @@ export class RecordlistFilterEditor extends LitElement {
     if (field.type === 'color') {
       return '#000000';
     }
-    return field.type === 'boolean' ? '1' : '';
+    return field.type === 'boolean' ? this.booleanChoices(field)[0].value : '';
+  }
+
+  // The stored value is the one of the column. A checkbox that is shown the other way round has "yes" at 0.
+  booleanChoices(field) {
+    const label = (value, fallback) => field.options.find((option) => option.value === value)?.label ?? t(fallback);
+    return [
+      { value: field.inverted ? '0' : '1', label: label('1', 'operator.yes') },
+      { value: field.inverted ? '1' : '0', label: label('0', 'operator.no') },
+    ];
   }
 
   touchAll(node) {
@@ -474,8 +483,7 @@ export class RecordlistFilterEditor extends LitElement {
       <recordlist-filter-field-picker .groups=${this.fieldGroups()} .value=${rule.field} ?show-names=${this.showNames} @field-change=${(e) => this.changeField(rule, e.detail.value)}></recordlist-filter-field-picker>
       ${field.type === 'boolean'
         ? html`<select class="form-select form-select-sm w-auto" aria-label=${t('aria.operator')} @change=${(e) => { rule.operator = 'equal'; rule.value = e.target.value; this.requestUpdate(); }}>
-          <option value="1" ?selected=${rule.value !== '0'}>${t('operator.yes')}</option>
-          <option value="0" ?selected=${rule.value === '0'}>${t('operator.no')}</option>
+          ${this.booleanChoices(field).map((choice) => html`<option value=${choice.value} ?selected=${rule.value === choice.value}>${choice.label}</option>`)}
         </select>`
         : html`<select class="form-select form-select-sm w-auto" aria-label=${t('aria.operator')} @change=${(e) => this.changeOperator(rule, e.target.value)}>
           ${field.operators.map((o) => html`<option value=${o} ?selected=${o === rule.operator}>${operatorLabel(o)}</option>`)}
@@ -526,7 +534,7 @@ export class RecordlistFilterEditor extends LitElement {
       return t('summary.ignoredField', { field: node.field });
     }
     if (field.type === 'boolean') {
-      return `${field.label} ${t(node.value === '1' ? 'operator.yes' : 'operator.no')}`;
+      return `${field.label} ${this.booleanChoices(field).find((choice) => choice.value === node.value)?.label ?? ''}`;
     }
     const operator = operatorLabel(node.operator);
     if (['is_empty', 'is_not_empty'].includes(node.operator)) {

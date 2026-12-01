@@ -17,6 +17,7 @@ final readonly class Field
      * @param string|null $nativeType dbType of a date field stored in a native column
      * @param string $handler class name of the FieldHandler that builds the rules of this field
      * @param string[]|null $operators the operators of the field, those of its type if not set
+     * @param bool $inverted whether the checkbox is shown the other way round than it is stored (`invertStateDisplay` in the TCA)
      * @param bool $nullable whether the column can hold NULL, which then means "no value" (`nullable` in the TCA)
      */
     public function __construct(
@@ -33,6 +34,7 @@ final readonly class Field
         public ?string $tab = null,
         public ?array $operators = null,
         public bool $nullable = false,
+        public bool $inverted = false,
     ) {}
 
     /**
@@ -57,6 +59,9 @@ final readonly class Field
             'options' => $this->getOptionList(),
             'tab' => $this->tab,
         ];
+        if ($this->type === FieldType::Boolean) {
+            $data['inverted'] = $this->inverted;
+        }
         if ($this->type === FieldType::Date) {
             $data['format'] = $this->dateFormat;
             $data['native'] = $this->nativeType;

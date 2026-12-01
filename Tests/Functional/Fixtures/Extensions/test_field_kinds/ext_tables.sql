@@ -1,6 +1,8 @@
 CREATE TABLE tx_testfieldkinds_record (
 	title varchar(255) DEFAULT '' NOT NULL,
 	single_flag tinyint(4) DEFAULT '0' NOT NULL,
+	inverted_flag tinyint(4) DEFAULT '0' NOT NULL,
+	labelled_flag tinyint(4) DEFAULT '0' NOT NULL,
 	flags int(11) DEFAULT '0' NOT NULL,
 	colors varchar(255) DEFAULT '' NOT NULL,
 	size varchar(30) DEFAULT '' NOT NULL,

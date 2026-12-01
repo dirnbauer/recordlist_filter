@@ -272,6 +272,17 @@ final class FilterApplierFieldKindsTest extends FunctionalTestCase
     }
 
     #[Test]
+    public function aCheckboxKnowsIfItIsShownTheOtherWayRoundAndWhichLabelsItHas(): void
+    {
+        $fields = $this->get(FieldCatalog::class)->getFields(self::TABLE);
+
+        self::assertFalse($fields['single_flag']->inverted);
+        self::assertSame([], $fields['single_flag']->options);
+        self::assertTrue($fields['inverted_flag']->inverted);
+        self::assertSame(['1' => 'Published', '0' => 'Draft'], $fields['labelled_flag']->options);
+    }
+
+    #[Test]
     public function theCatalogDescribesTheOtherKindsOfField(): void
     {
         $fields = $this->get(FieldCatalog::class)->getFields(self::TABLE);

@@ -43,6 +43,15 @@ final class FieldCatalogTest extends FunctionalTestCase
     }
 
     #[Test]
+    public function theDisableFieldIsShownTheOtherWayRound(): void
+    {
+        $fields = $this->get(FieldCatalog::class)->getFields('fe_users');
+
+        self::assertTrue($fields['disable']->inverted);
+        self::assertTrue($fields['disable']->toArray()['inverted']);
+    }
+
+    #[Test]
     public function aFieldIsHandedToTheEditorWithoutAnythingAboutItsStorage(): void
     {
         $fields = $this->get(FieldCatalog::class)->getFields('fe_users');

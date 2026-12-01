@@ -19,7 +19,14 @@ final readonly class BooleanHandler implements FieldHandler
 
     public function describe(FieldTypeInterface $field, FieldContext $context): ?Field
     {
-        return new Field($field->getName(), $context->label, $context->system, FieldType::Boolean, self::class, tab: $context->tab);
+        $item = $field->getConfiguration()['items'][0] ?? [];
+        $options = [];
+        foreach (['1' => 'labelChecked', '0' => 'labelUnchecked'] as $value => $key) {
+            if (($item[$key] ?? '') !== '') {
+                $options[$value] = $GLOBALS['LANG']->sL($item[$key]);
+            }
+        }
+        return new Field($field->getName(), $context->label, $context->system, FieldType::Boolean, self::class, options: $options, tab: $context->tab, inverted: (bool)($item['invertStateDisplay'] ?? false));
     }
 
     public function build(QueryBuilder $queryBuilder, string $table, Field $field, string $operator, string $value): ?string

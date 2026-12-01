@@ -6,11 +6,13 @@ return [
         'label' => 'title',
     ],
     'types' => [
-        '1' => ['showitem' => 'title, single_flag, flags, colors, size, category_list, tint, layout, nation, ident, folder_single, folder_list, amount, amount_nullable, children, refs, other_refs, images, image_single, linked, tree_list, code_single, code_multi, code_mixed, code_number, owners, owners_mm, any_table'],
+        '1' => ['showitem' => 'title, single_flag, inverted_flag, labelled_flag, flags, colors, size, category_list, tint, layout, nation, ident, folder_single, folder_list, amount, amount_nullable, children, refs, other_refs, images, image_single, linked, tree_list, code_single, code_multi, code_mixed, code_number, owners, owners_mm, any_table'],
     ],
     'columns' => [
         'title' => ['label' => 'Title', 'config' => ['type' => 'input']],
         'single_flag' => ['label' => 'Single flag', 'config' => ['type' => 'check', 'renderType' => 'checkboxToggle']],
+        'inverted_flag' => ['label' => 'Enabled', 'config' => ['type' => 'check', 'renderType' => 'checkboxToggle', 'items' => [['label' => '', 'invertStateDisplay' => true]]]],
+        'labelled_flag' => ['label' => 'Status', 'config' => ['type' => 'check', 'renderType' => 'checkboxToggle', 'items' => [['label' => '', 'labelChecked' => 'Published', 'labelUnchecked' => 'Draft']]]],
         'flags' => [
             'label' => 'Flags',
             'config' => [
