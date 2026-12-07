@@ -28,6 +28,66 @@ final readonly class WorkspaceOverlay
     ) {}
 
     /**
+     * Makes the expression of a filter decide by the row the record list shows. A row without a version is shown
+     * as it is, the expression is asked for the row itself. A live row with a version is shown with the values of
+     * the version, the expression is asked for that one: in a sub-select on the same table, where the name of the
+     * table means the version. A live row whose version is a move pointer is not shown, the move pointer is a row
+     * of its own in the query of the list.
+     *
+     * @param string $expression the expression as the field handlers build it for the table
+     */
+    public function decideByShownRow(QueryBuilder $queryBuilder, string $table, string $expression): string
+    {
+        if (!$this->isActive($table)) {
+            return $expression;
+        }
+        $expr = $queryBuilder->expr();
+        $matchingVersions = $expr->and(
+            $expr->eq($table . '.t3ver_wsid', $this->getWorkspaceId()),
+            $expr->gt($table . '.t3ver_oid', 0),
+            $expr->neq($table . '.t3ver_state', VersionState::MOVE_POINTER->value),
+            (new DeletedRestriction())->buildExpression([$table => $table], $expr),
+            $expression,
+        );
+        return (string)$expr->or(
+            $expr->and('NOT ' . $this->hasVersion($queryBuilder, $table), $expression),
+            $queryBuilder->quoteIdentifier($table . '.uid') . ' IN (SELECT ' . $queryBuilder->quoteIdentifier($table . '.t3ver_oid')
+                . ' FROM ' . $queryBuilder->quoteIdentifier($table) . ' WHERE ' . $matchingVersions . ')',
+        );
+    }
+
+    /**
+     * The uid the record list shows a row under: a version that changes or deletes a record under the uid of the
+     * live record, a new and a moved record under the uid of their row in the workspace.
+     *
+     * @return string|null null if every row is shown under its own uid
+     */
+    public function getShownUid(QueryBuilder $queryBuilder, string $table): ?string
+    {
+        if (!$this->isActive($table)) {
+            return null;
+        }
+        $liveUid = $queryBuilder->quoteIdentifier($table . '.t3ver_oid');
+        $isNoMovePointer = $queryBuilder->quoteIdentifier($table . '.t3ver_state') . ' <> ' . VersionState::MOVE_POINTER->value;
+        return 'CASE WHEN ' . $liveUid . ' > 0 AND ' . $isNoMovePointer . ' THEN ' . $liveUid
+            . ' ELSE ' . $queryBuilder->quoteIdentifier($table . '.uid') . ' END';
+    }
+
+    /**
+     * The uid the records of other tables store to point to a row: the uid of the live record, also for a version
+     * and for a moved record.
+     */
+    public function getLiveUid(QueryBuilder $queryBuilder, string $table): string
+    {
+        $uid = $queryBuilder->quoteIdentifier($table . '.uid');
+        if (!$this->isActive($table)) {
+            return $uid;
+        }
+        $liveUid = $queryBuilder->quoteIdentifier($table . '.t3ver_oid');
+        return 'CASE WHEN ' . $liveUid . ' > 0 THEN ' . $liveUid . ' ELSE ' . $uid . ' END';
+    }
+
+    /**
      * Restricts the rows of a table to its records as the workspace has them, one row for each: the live rows
      * without a version, and the rows of the workspace (versions, new and moved records) except those of records
      * that are deleted there. A version and a moved record hold the uid of their live record in `t3ver_oid`.

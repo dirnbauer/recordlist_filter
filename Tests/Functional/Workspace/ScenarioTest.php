@@ -15,6 +15,38 @@ use TYPO3\CMS\Core\Versioning\VersionState;
 final class ScenarioTest extends AbstractWorkspaceTestCase
 {
     #[Test]
+    public function theWorkspacesHoldTheRecordsInTheExpectedStates(): void
+    {
+        self::assertSame([
+            'changed-to-match: changed in workspace 1',
+            'changed-to-other: changed in workspace 1',
+            'deleted: deleted in workspace 1',
+            'moved-away: moved in workspace 1',
+            'moved-here: moved in workspace 1',
+            'new: new in workspace 1',
+            'child-added: changed in workspace 1',
+            'parent-changed: changed in workspace 1',
+            'parent-moved: moved in workspace 1',
+            'changed-elsewhere: changed in workspace 2',
+            'new-elsewhere: new in workspace 2',
+        ], $this->describeRowsOfWorkspaces(self::TABLE, 'name'));
+    }
+
+    #[Test]
+    public function theWorkspacesHoldTheChildRecordsInTheExpectedStates(): void
+    {
+        self::assertSame([
+            'child of child-added: new in workspace 1',
+            'child of child-deleted: deleted in workspace 1',
+            'child of parent-changed: changed in workspace 1',
+            'child of parent-moved: moved in workspace 1',
+            'child of child-deleted-elsewhere: deleted in workspace 2',
+        ], $this->describeRowsOfWorkspaces('tx_testworkspaces_child', 'title'));
+        // The image of the website user image-deleted
+        self::assertSame(['fe_users: deleted in workspace 1'], $this->describeRowsOfWorkspaces('sys_file_reference', 'tablenames'));
+    }
+
+    #[Test]
     public function theWorkspacesHoldTheTopicsInTheExpectedStates(): void
     {
         self::assertSame([
@@ -24,6 +56,36 @@ final class ScenarioTest extends AbstractWorkspaceTestCase
             'Renamed elsewhere (other title): changed in workspace 2',
             'New elsewhere: new in workspace 2',
         ], $this->describeRowsOfWorkspaces('tx_testworkspaces_topic', 'title'));
+    }
+
+    #[Test]
+    public function withoutAFilterTheRecordListShowsWhatTheWorkspacesHold(): void
+    {
+        self::assertSame(
+            ['changed-elsewhere', 'changed-to-match', 'changed-to-other', 'deleted', 'moved-away', 'unchanged', 'unchanged-other'],
+            $this->listedNames(self::LISTED_PAGE)
+        );
+        self::assertSame(['moved-here'], $this->listedNames(self::OTHER_PAGE));
+
+        $this->switchToWorkspace(self::WORKSPACE);
+
+        // A record that is deleted in the workspace stays in the list, the list marks it as deleted
+        self::assertSame(
+            ['changed-elsewhere', 'changed-to-match', 'changed-to-other', 'deleted', 'moved-here', 'new', 'unchanged', 'unchanged-other'],
+            $this->listedNames(self::LISTED_PAGE)
+        );
+        self::assertSame(['moved-away'], $this->listedNames(self::OTHER_PAGE));
+        self::assertSame(
+            ['child-added', 'child-deleted', 'child-deleted-elsewhere', 'child-unchanged', 'no-child', 'parent-changed', 'parent-moved'],
+            $this->listedNames(self::PARENTS_PAGE)
+        );
+
+        $this->switchToWorkspace(self::OTHER_WORKSPACE);
+
+        self::assertSame(
+            ['changed-elsewhere', 'changed-to-match', 'changed-to-other', 'deleted', 'moved-away', 'new-elsewhere', 'unchanged', 'unchanged-other'],
+            $this->listedNames(self::LISTED_PAGE)
+        );
     }
 
     /**
